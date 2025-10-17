@@ -1,0 +1,108 @@
+#wrapper {
+    width: 60%;
+    margin: 0 auto;
+    background-color: rgb(245, 243, 243);
+}
+
+nav {
+    float: right;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 15px;
+    padding-left: 10px;
+    background-color: rgb(226, 218, 218);
+    color: #424141;
+}
+
+#sites {
+    font-style: italic;
+}
+
+#text {
+    padding-right: 10px;
+    text-align: justify;
+}
+
+header {
+    text-align: center;
+    background-color: rgb(175, 104, 104);
+    color: #ffffff;
+    padding: 10px;
+    font-family: Sans-serif;
+}
+
+footer {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+#tagline {
+    margin-top: 0px;
+    text-align: center;
+    font-style: italic;
+}
+
+p {
+    text-align: justify;
+    margin-left: 1px;
+    margin-right: 15px;
+    font-family: Sans-serif;
+    font-size: 15px;
+}
+
+h2 {
+    color: #424141;
+}
+
+#morning {
+    margin-left: 15px;
+    color: #504f4f;
+}
+
+#midday {
+    margin-left: 15px;
+    color: #504f4f;
+}
+
+#highlight {
+    margin-left: 15px;
+    color: #504f4f;
+}
+
+article {
+    margin-left: 15px;
+    color: #504f4f;
+}
+
+aside {
+    margin-left: 15px;
+    color: #504f4f;
+}
+
+footer {
+    background-color: rgb(175, 104, 104);
+    color: #ffffff;
+    text-align: center;
+    padding: 1px;
+}
+
+#quotes {
+    text-align: center;
+    font-style: italic;
+}
+
+a:visited {
+  color: rgb(105, 71, 71);
+}
+
+a:hover {
+  background-color: rgb(138, 133, 133);
+}
+
+#ref {
+    font-style: italic;
+    color: rgb(105, 71, 71);
+}
